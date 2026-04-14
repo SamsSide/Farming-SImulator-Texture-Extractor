@@ -23,10 +23,12 @@ A desktop tool for Farming Simulator 25 that scans a map directory, reads every 
 ## Requirements
 
 - Python 3.10 or later
-- [Pillow](https://python-pillow.org/) for image previews (optional but recommended)
+- Dependencies listed in `requirements.txt`
+
+Install all dependencies with:
 
 ```
-pip install pillow
+pip install -r requirements.txt
 ```
 
 ---
